@@ -1,0 +1,13 @@
+{
+  "name": "captive-portal-audio-app",
+  "version": "1.0.0",
+  "description": "Offline audio app with captive portal - scan QR to connect and auto-load app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate-qr": "node generate-wifi-qr.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  }
+}

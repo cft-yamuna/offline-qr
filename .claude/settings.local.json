@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"\\(Get-Item mini-app.html\\).Length\")",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(node generate-qr.js:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
